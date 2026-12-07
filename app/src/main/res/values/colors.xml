@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sand">#F4A460</color>
+    <color name="sky">#87CEEB</color>
+    <color name="pharaoh">#FFD700</color>
+    <color name="headdress">#1E90FF</color>
+    <color name="coin">#FFD700</color>
+    <color name="trap">#DC143C</color>
+    <color name="text">#FFFFFF</color>
+</resources>
